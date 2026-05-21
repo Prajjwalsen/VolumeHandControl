@@ -20,7 +20,7 @@ Control your system volume in real-time using hand gestures, OpenCV, MediaPipe, 
 
 ---
 
-<h2 align="center">📌 Project Overview</h2>
+# 📌 Project Overview 
 
 VolumeHandControl is a real-time Computer Vision project that allows users to control their system volume using hand gestures captured through a webcam.
 
@@ -35,7 +35,7 @@ The distance between the thumb tip and index finger tip is used to dynamically i
 
 ---
 
-<h2 align="center">🚀 Features</h2>
+# 🚀 Features 
 
 ✅ Real-Time Hand Tracking  
 ✅ Finger Distance Detection  
@@ -49,7 +49,7 @@ The distance between the thumb tip and index finger tip is used to dynamically i
 
 ---
 
-<h2 align="center">🖼️ Hand Landmark Mapping</h2>
+# Hand Landmark Mapping 
 
 <p align="center">
   <img src="hand_landmarks.png" width="950">
@@ -70,7 +70,7 @@ The distance between the thumb tip and index finger tip is used to dynamically i
 
 ---
 
-<h2 align="center">⚙️ Technologies Used</h2>
+# ⚙️ Technologies Used 
 
 | Technology | Purpose |
 |---|---|
@@ -82,7 +82,7 @@ The distance between the thumb tip and index finger tip is used to dynamically i
 
 ---
 
-<h2 align="center">📂 Project Structure</h2>
+# 📂 Project Structure 
 
 ```bash
 VolumeHandControl/
@@ -97,7 +97,7 @@ VolumeHandControl/
 
 ---
 
-<h2 align="center">📦 Installation</h2>
+# 📦 Installation 
 
 ### 1️⃣ Clone Repository
 
@@ -147,7 +147,7 @@ pip install -r requirements.txt
 
 ---
 
-<h2 align="center">▶️ How It Works</h2>
+# ▶️ How It Works
 
 1. Webcam captures hand movement  
 2. MediaPipe detects hand landmarks  
@@ -157,7 +157,7 @@ pip install -r requirements.txt
 
 ---
 
-<h2 align="center">🧠 Core Gesture Logic</h2>
+# 🧠 Core Gesture Logic 
 
 ```python
 length = math.hypot(x2 - x1, y2 - y1)
@@ -169,7 +169,7 @@ volume.SetMasterVolumeLevel(vol, None)
 
 ---
 
-<h2 align="center">🎯 Future Improvements</h2>
+# 🎯 Future Improvements 
 
 - 🤚 Gesture Lock System
 - 🔇 Mute Gesture
@@ -180,7 +180,7 @@ volume.SetMasterVolumeLevel(vol, None)
 
 ---
 
-<h2 align="center">📸 Output Features</h2>
+# 📸 Output Features
 
 ✔️ Real-Time Finger Tracking  
 ✔️ Dynamic Volume Bar  
@@ -190,7 +190,7 @@ volume.SetMasterVolumeLevel(vol, None)
 
 ---
 
-<h2 align="center">🤝 Contributing</h2>
+# 🤝 Contributing
 
 Contributions are welcome!
 
@@ -204,7 +204,7 @@ If you'd like to improve this project:
 
 ---
 
-<h2 align="center">⭐ Support</h2>
+# ⭐ Support
 
 If you found this project useful:
 
@@ -213,10 +213,7 @@ If you found this project useful:
 📢 Share with others  
 
 ---
-
-<h2 align="center">👨‍💻 Author</h2>
-
-<div align="center">
+# 👨‍💻 Author
 
 ## Prajjwal Sen
 
@@ -230,7 +227,7 @@ https://github.com/Prajjwalsen
 
 ---
 
-<h2 align="center">📜 License</h2>
+# 📜 License
 
 This project is licensed under the MIT License.
 
